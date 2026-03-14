@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact & Feedback - LuxStay Hotel</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNav">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <i class="bi bi-building me-2"></i>LuxStay
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="rooms.html">Rooms</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="contact.html">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" data-bs-toggle="modal" data-bs-target="#loginModal">Login</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="btn btn-gold ms-2" href="rooms.html">Book Now</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center text-white">
+                    <h1 class="display-4 fw-bold">Contact Us</h1>
+                    <p class="lead">Get in touch with our friendly team</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Information -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row g-4 mb-5">
+                <div class="col-lg-4 col-md-6">
+                    <div class="contact-info-card text-center p-4">
+                        <div class="contact-icon">
+                            <i class="bi bi-geo-alt"></i>
+                        </div>
+                        <h5>Visit Us</h5>
+                        <p class="text-muted">123 Luxury Avenue<br>City Center, State 12345<br>United States</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="contact-info-card text-center p-4">
+                        <div class="contact-icon">
+                            <i class="bi bi-telephone"></i>
+                        </div>
+                        <h5>Call Us</h5>
+                        <p class="text-muted">Reception: +1 (555) 123-4567<br>Reservations: +1 (555) 123-4568<br>24/7 Concierge: +1 (555) 123-4569</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="contact-info-card text-center p-4">
+                        <div class="contact-icon">
+                            <i class="bi bi-envelope"></i>
+                        </div>
+                        <h5>Email Us</h5>
+                        <p class="text-muted">General: info@luxstay.com<br>Reservations: book@luxstay.com<br>Events: events@luxstay.com</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section id="contact-form" class="py-5 bg-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <div class="contact-form-container">
+                        <h3 class="text-center mb-4">Send Us a Message</h3>
+                        <form id="contactForm">
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label for="contactName" class="form-label">Full Name *</label>
+                                    <input type="text" class="form-control" id="contactName" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="contactEmail" class="form-label">Email Address *</label>
+                                    <input type="email" class="form-control" id="contactEmail" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="contactPhone" class="form-label">Phone Number</label>
+                                    <input type="tel" class="form-control" id="contactPhone">
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="contactSubject" class="form-label">Subject *</label>
+                                    <select class="form-select" id="contactSubject" required>
+                                        <option value="">Select Subject</option>
+                                        <option value="reservation">Reservation Inquiry</option>
+                                        <option value="complaint">Complaint</option>
+                                        <option value="compliment">Compliment</option>
+                                        <option value="event">Event Planning</option>
+                                        <option value="other">Other</option>
+                                    </select>
+                                </div>
+                                <div class="col-12">
+                                    <label for="contactMessage" class="form-label">Message *</label>
+                                    <textarea class="form-control" id="contactMessage" rows="5" required placeholder="Please provide details about your inquiry..."></textarea>
+                                </div>
+                                <div class="col-12 text-center">
+                                    <button type="submit" class="btn btn-navy btn-lg px-5">
+                                        <span class="contact-btn-text">Send Message</span>
+                                        <span class="contact-btn-loading d-none">
+                                            <span class="spinner-border spinner-border-sm me-2"></span>
+                                            Sending...
+                                        </span>
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section id="map" class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <h3 class="text-center mb-4">Find Us</h3>
+                    <div class="map-container">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3048.4123456789!2d-74.0059413!3d40.7589413!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259af0c2f2a5b%3A0x1234567890abcdef!2sLuxury%20Hotel%20NYC!5e0!3m2!1sen!2sus!4v1234567890123!5m2!1sen!2sus" 
+                            width="100%" 
+                            height="450" 
+                            style="border:0; border-radius: 10px;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Feedback Section -->
+    <section id="feedback" class="py-5 bg-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <div class="feedback-container">
+                        <h3 class="text-center mb-4">Share Your Experience</h3>
+                        <p class="text-center text-muted mb-4">Your feedback helps us improve our service and experience for all guests.</p>
+                        
+                        <form id="feedbackForm">
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label for="feedbackName" class="form-label">Your Name *</label>
+                                    <input type="text" class="form-control" id="feedbackName" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="feedbackEmail" class="form-label">Email Address *</label>
+                                    <input type="email" class="form-control" id="feedbackEmail" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="stayDate" class="form-label">Date of Stay</label>
+                                    <input type="date" class="form-control" id="stayDate">
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="roomType" class="form-label">Room Type</label>
+                                    <select class="form-select" id="roomType">
+                                        <option value="">Select Room Type</option>
+                                        <option value="standard">Standard Room</option>
+                                        <option value="deluxe">Deluxe Room</option>
+                                        <option value="suite">Luxury Suite</option>
+                                    </select>
+                                </div>
+                                <div class="col-12">
+                                    <label class="form-label">Overall Rating *</label>
+                                    <div class="rating-stars" id="ratingStars">
+                                        <i class="bi bi-star" data-rating="1"></i>
+                                        <i class="bi bi-star" data-rating="2"></i>
+                                        <i class="bi bi-star" data-rating="3"></i>
+                                        <i class="bi bi-star" data-rating="4"></i>
+                                        <i class="bi bi-star" data-rating="5"></i>
+                                    </div>
+                                    <input type="hidden" id="rating" required>
+                                </div>
+                                <div class="col-12">
+                                    <label for="feedbackComment" class="form-label">Your Comments *</label>
+                                    <textarea class="form-control" id="feedbackComment" rows="4" required placeholder="Tell us about your experience..."></textarea>
+                                </div>
+                                <div class="col-12">
+                                    <div class="form-check">
+                                        <input class="form-check-input" type="checkbox" id="allowPublic">
+                                        <label class="form-check-label" for="allowPublic">
+                                            Allow us to use this feedback as a public testimonial
+                                        </label>
+                                    </div>
+                                </div>
+                                <div class="col-12 text-center">
+                                    <button type="submit" class="btn btn-gold btn-lg px-5">
+                                        <span class="feedback-btn-text">Submit Feedback</span>
+                                        <span class="feedback-btn-loading d-none">
+                                            <span class="spinner-border spinner-border-sm me-2"></span>
+                                            Submitting...
+                                        </span>
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recent Feedback Display -->
+    <section id="recent-feedback" class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-10 mx-auto">
+                    <h3 class="text-center mb-4">Recent Guest Feedback</h3>
+                    <div id="feedbackDisplay" class="row g-4">
+                        <!-- Feedback items will be displayed here -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta-section py-5">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8 text-center text-white">
+                    <h3>Ready to Experience Luxury?</h3>
+                    <p class="mb-4">Book your stay today or subscribe to our newsletter for exclusive offers and updates.</p>
+                    <div class="cta-buttons">
+                        <a href="rooms.html" class="btn btn-gold btn-lg me-3">Book Now</a>
+                        <button class="btn btn-outline-light btn-lg" data-bs-toggle="modal" data-bs-target="#newsletterModal">Subscribe Newsletter</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Modal -->
+    <div class="modal fade" id="newsletterModal" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Subscribe to Our Newsletter</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <p>Stay updated with our latest offers, events, and news!</p>
+                    <form id="newsletterModalForm">
+                        <div class="mb-3">
+                            <label for="newsletterName" class="form-label">Full Name</label>
+                            <input type="text" class="form-control" id="newsletterName" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="newsletterEmail" class="form-label">Email Address</label>
+                            <input type="email" class="form-control" id="newsletterEmail" required>
+                        </div>
+                        <div class="mb-3">
+                            <div class="form-check">
+                                <input class="form-check-input" type="checkbox" id="agreeNewsletter" required>
+                                <label class="form-check-label" for="agreeNewsletter">
+                                    I agree to receive promotional emails and newsletters
+                                </label>
+                            </div>
+                        </div>
+                        <button type="submit" class="btn btn-navy w-100">Subscribe Now</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Login Modal -->
+    <div class="modal fade" id="loginModal" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Login to Your Account</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="loginForm">
+                        <div class="mb-3">
+                            <label for="loginEmail" class="form-label">Email</label>
+                            <input type="email" class="form-control" id="loginEmail" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="loginPassword" class="form-label">Password</label>
+                            <input type="password" class="form-control" id="loginPassword" required>
+                        </div>
+                        <button type="submit" class="btn btn-navy w-100">Login</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-navy text-white py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h5 class="text-gold mb-3">LuxStay Hotel</h5>
+                    <p>Experience luxury hospitality redefined. Your comfort is our priority, and your satisfaction is our commitment.</p>
+                    <div class="social-links">
+                        <a href="#" class="text-white me-3"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="text-white me-3"><i class="bi bi-twitter"></i></a>
+                        <a href="#" class="text-white me-3"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="text-white"><i class="bi bi-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h6 class="text-gold mb-3">Quick Links</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" class="text-white-50">Home</a></li>
+                        <li><a href="rooms.html" class="text-white-50">Rooms</a></li>
+                        <li><a href="contact.html" class="text-white-50">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h6 class="text-gold mb-3">Contact Info</h6>
+                    <p class="mb-2"><i class="bi bi-geo-alt me-2"></i>123 Luxury Avenue</p>
+                    <p class="mb-2"><i class="bi bi-telephone me-2"></i>+1 (555) 123-4567</p>
+                    <p class="mb-2"><i class="bi bi-envelope me-2"></i>info@luxstay.com</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button id="scrollTopBtn" class="scroll-top-btn">
+        <i class="bi bi-arrow-up"></i>
+    </button>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

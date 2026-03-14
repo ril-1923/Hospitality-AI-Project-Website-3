@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rooms & Booking - LuxStay Hotel</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNav">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <i class="bi bi-building me-2"></i>LuxStay
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="rooms.html">Rooms</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" data-bs-toggle="modal" data-bs-target="#loginModal">Login</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="btn btn-gold ms-2" href="#booking">Book Now</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center text-white">
+                    <h1 class="display-4 fw-bold">Luxury Rooms & Suites</h1>
+                    <p class="lead">Discover our premium accommodations designed for your comfort</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Room Gallery -->
+    <section id="rooms" class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center mb-5">
+                    <h2 class="section-title">Our Room Types</h2>
+                    <p class="lead text-muted">Choose from our selection of beautifully appointed rooms and suites.</p>
+                </div>
+            </div>
+            <div class="row g-4">
+                <!-- Standard Room -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="room-card">
+                        <div class="room-image">
+                            <img src="https://images.pexels.com/photos/164595/pexels-photo-164595.jpeg?auto=compress&cs=tinysrgb&w=600" class="img-fluid" alt="Standard Room">
+                            <div class="room-overlay">
+                                <button class="btn btn-outline-light" data-bs-toggle="modal" data-bs-target="#roomModal1">View Details</button>
+                            </div>
+                        </div>
+                        <div class="room-info p-4">
+                            <h4>Standard Room</h4>
+                            <p class="text-muted">Comfortable and well-appointed room with modern amenities.</p>
+                            <div class="room-features mb-3">
+                                <span class="feature-tag"><i class="bi bi-wifi"></i> Free WiFi</span>
+                                <span class="feature-tag"><i class="bi bi-snow"></i> AC</span>
+                                <span class="feature-tag"><i class="bi bi-cup-hot"></i> Breakfast</span>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <div class="price">
+                                    <span class="text-gold h4">$99</span>
+                                    <small class="text-muted">/night</small>
+                                </div>
+                                <button class="btn btn-navy" onclick="selectRoom('standard', 99)">Book Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Deluxe Room -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="room-card">
+                        <div class="room-image">
+                            <img src="https://images.pexels.com/photos/271618/pexels-photo-271618.jpeg?auto=compress&cs=tinysrgb&w=600" class="img-fluid" alt="Deluxe Room">
+                            <div class="room-overlay">
+                                <button class="btn btn-outline-light" data-bs-toggle="modal" data-bs-target="#roomModal2">View Details</button>
+                            </div>
+                        </div>
+                        <div class="room-info p-4">
+                            <h4>Deluxe Room</h4>
+                            <p class="text-muted">Spacious room with premium amenities and city view.</p>
+                            <div class="room-features mb-3">
+                                <span class="feature-tag"><i class="bi bi-wifi"></i> Free WiFi</span>
+                                <span class="feature-tag"><i class="bi bi-snow"></i> AC</span>
+                                <span class="feature-tag"><i class="bi bi-cup-hot"></i> Breakfast</span>
+                                <span class="feature-tag"><i class="bi bi-tv"></i> Smart TV</span>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <div class="price">
+                                    <span class="text-gold h4">$159</span>
+                                    <small class="text-muted">/night</small>
+                                </div>
+                                <button class="btn btn-navy" onclick="selectRoom('deluxe', 159)">Book Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Suite -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="room-card">
+                        <div class="room-image">
+                            <img src="https://images.pexels.com/photos/1743373/pexels-photo-1743373.jpeg?auto=compress&cs=tinysrgb&w=600" class="img-fluid" alt="Luxury Suite">
+                            <div class="room-overlay">
+                                <button class="btn btn-outline-light" data-bs-toggle="modal" data-bs-target="#roomModal3">View Details</button>
+                            </div>
+                        </div>
+                        <div class="room-info p-4">
+                            <h4>Luxury Suite</h4>
+                            <p class="text-muted">Ultimate luxury with separate living area and premium amenities.</p>
+                            <div class="room-features mb-3">
+                                <span class="feature-tag"><i class="bi bi-wifi"></i> Free WiFi</span>
+                                <span class="feature-tag"><i class="bi bi-snow"></i> AC</span>
+                                <span class="feature-tag"><i class="bi bi-cup-hot"></i> Breakfast</span>
+                                <span class="feature-tag"><i class="bi bi-tv"></i> Smart TV</span>
+                                <span class="feature-tag"><i class="bi bi-droplet"></i> Jacuzzi</span>
+                            </div>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <div class="price">
+                                    <span class="text-gold h4">$299</span>
+                                    <small class="text-muted">/night</small>
+                                </div>
+                                <button class="btn btn-navy" onclick="selectRoom('suite', 299)">Book Now</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Form Section -->
+    <section id="booking" class="py-5 bg-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <div class="booking-form-container">
+                        <h3 class="text-center mb-4">Book Your Stay</h3>
+                        <form id="bookingForm">
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label for="guestName" class="form-label">Full Name *</label>
+                                    <input type="text" class="form-control" id="guestName" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="guestEmail" class="form-label">Email *</label>
+                                    <input type="email" class="form-control" id="guestEmail" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="checkIn" class="form-label">Check-in Date *</label>
+                                    <input type="date" class="form-control" id="checkIn" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="checkOut" class="form-label">Check-out Date *</label>
+                                    <input type="date" class="form-control" id="checkOut" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="roomType" class="form-label">Room Type *</label>
+                                    <select class="form-select" id="roomType" required>
+                                        <option value="">Select Room Type</option>
+                                        <option value="standard">Standard Room - $99/night</option>
+                                        <option value="deluxe">Deluxe Room - $159/night</option>
+                                        <option value="suite">Luxury Suite - $299/night</option>
+                                    </select>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="guests" class="form-label">Number of Guests *</label>
+                                    <select class="form-select" id="guests" required>
+                                        <option value="">Select Guests</option>
+                                        <option value="1">1 Guest</option>
+                                        <option value="2">2 Guests</option>
+                                        <option value="3">3 Guests</option>
+                                        <option value="4">4 Guests</option>
+                                    </select>
+                                </div>
+                                <div class="col-12">
+                                    <label for="specialRequests" class="form-label">Special Requests</label>
+                                    <textarea class="form-control" id="specialRequests" rows="3" placeholder="Any special requests or requirements..."></textarea>
+                                </div>
+                                <div class="col-12">
+                                    <div class="booking-summary p-3 bg-white rounded">
+                                        <h6>Booking Summary</h6>
+                                        <div id="bookingSummary">
+                                            <p class="text-muted">Please select dates and room type to see pricing</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-12 text-center">
+                                    <button type="submit" class="btn btn-gold btn-lg px-5">
+                                        <span class="booking-btn-text">Complete Booking</span>
+                                        <span class="booking-btn-loading d-none">
+                                            <span class="spinner-border spinner-border-sm me-2"></span>
+                                            Processing...
+                                        </span>
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Special Offers -->
+    <section id="offers" class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center mb-5">
+                    <h2 class="section-title">Special Offers</h2>
+                    <p class="lead text-muted">Take advantage of our exclusive deals and packages.</p>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="offer-card">
+                        <div class="offer-badge">20% OFF</div>
+                        <div class="p-4">
+                            <h5>Weekend Getaway</h5>
+                            <p class="text-muted">Book Friday-Sunday and save 20% on your stay. Perfect for a romantic weekend!</p>
+                            <ul class="list-unstyled">
+                                <li><i class="bi bi-check-circle text-gold"></i> Free breakfast</li>
+                                <li><i class="bi bi-check-circle text-gold"></i> Late checkout</li>
+                                <li><i class="bi bi-check-circle text-gold"></i> Spa discount</li>
+                            </ul>
+                            <button class="btn btn-outline-navy">Learn More</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="offer-card">
+                        <div class="offer-badge">SPECIAL</div>
+                        <div class="p-4">
+                            <h5>Honeymoon Package</h5>
+                            <p class="text-muted">Celebrate your special moment with our romantic honeymoon package.</p>
+                            <ul class="list-unstyled">
+                                <li><i class="bi bi-check-circle text-gold"></i> Champagne & flowers</li>
+                                <li><i class="bi bi-check-circle text-gold"></i> Couples spa treatment</li>
+                                <li><i class="bi bi-check-circle text-gold"></i> Romantic dinner</li>
+                            </ul>
+                            <button class="btn btn-outline-navy">Learn More</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="offer-card">
+                        <div class="offer-badge">15% OFF</div>
+                        <div class="p-4">
+                            <h5>Corporate Bookings</h5>
+                            <p class="text-muted">Special rates for business travelers and corporate events.</p>
+                            <ul class="list-unstyled">
+                                <li><i class="bi bi-check-circle text-gold"></i> Meeting room access</li>
+                                <li><i class="bi bi-check-circle text-gold"></i> Business center</li>
+                                <li><i class="bi bi-check-circle text-gold"></i> Express check-in</li>
+                            </ul>
+                            <button class="btn btn-outline-navy">Contact Sales</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="py-5 bg-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center mb-5">
+                    <h2 class="section-title">Frequently Asked Questions</h2>
+                    <p class="lead text-muted">Find answers to common questions about our hotel and services.</p>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <div class="accordion" id="faqAccordion">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                                    What is the check-in and check-out time?
+                                </button>
+                            </h2>
+                            <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Check-in time is 3:00 PM and check-out time is 11:00 AM. Early check-in and late check-out may be available upon request and subject to availability.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                                    Do you offer airport transportation?
+                                </button>
+                            </h2>
+                            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Yes, we provide complimentary airport pickup and drop-off services for all our guests. Please contact our concierge at least 24 hours in advance to arrange transportation.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                                    What amenities are included in the room?
+                                </button>
+                            </h2>
+                            <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    All rooms include free WiFi, air conditioning, flat-screen TV, minibar, safe, and premium toiletries. Higher category rooms also include additional amenities like spa bathrobes, Nespresso machine, and premium bedding.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">
+                                    Is breakfast included in the room rate?
+                                </button>
+                            </h2>
+                            <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Breakfast is included for all room types as indicated in our room descriptions. We offer a continental breakfast buffet from 6:30 AM to 10:30 AM daily.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5">
+                                    What is your cancellation policy?
+                                </button>
+                            </h2>
+                            <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    Free cancellation is available up to 24 hours before your check-in date. Cancellations made within 24 hours of arrival may be subject to a one-night charge. Special packages may have different cancellation policies.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Room Detail Modals -->
+    <!-- Standard Room Modal -->
+    <div class="modal fade" id="roomModal1" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Standard Room</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <img src="https://images.pexels.com/photos/164595/pexels-photo-164595.jpeg?auto=compress&cs=tinysrgb&w=800" class="img-fluid mb-3" alt="Standard Room">
+                    <h6>Room Features:</h6>
+                    <ul>
+                        <li>25 sqm of comfortable space</li>
+                        <li>Queen-size bed with premium linens</li>
+                        <li>Free high-speed WiFi</li>
+                        <li>Air conditioning</li>
+                        <li>Flat-screen TV with cable channels</li>
+                        <li>Work desk and chair</li>
+                        <li>Private bathroom with shower</li>
+                        <li>Complimentary breakfast buffet</li>
+                    </ul>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <button type="button" class="btn btn-navy" onclick="selectRoom('standard', 99)" data-bs-dismiss="modal">Book This Room</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Deluxe Room Modal -->
+    <div class="modal fade" id="roomModal2" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Deluxe Room</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <img src="https://images.pexels.com/photos/271618/pexels-photo-271618.jpeg?auto=compress&cs=tinysrgb&w=800" class="img-fluid mb-3" alt="Deluxe Room">
+                    <h6>Room Features:</h6>
+                    <ul>
+                        <li>35 sqm of luxurious space</li>
+                        <li>King-size bed with premium linens</li>
+                        <li>City view from large windows</li>
+                        <li>Free high-speed WiFi</li>
+                        <li>Air conditioning</li>
+                        <li>55" Smart TV with streaming services</li>
+                        <li>Seating area with armchair</li>
+                        <li>Work desk with ergonomic chair</li>
+                        <li>Marble bathroom with bathtub</li>
+                        <li>Minibar and coffee machine</li>
+                        <li>Complimentary breakfast buffet</li>
+                    </ul>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <button type="button" class="btn btn-navy" onclick="selectRoom('deluxe', 159)" data-bs-dismiss="modal">Book This Room</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Suite Modal -->
+    <div class="modal fade" id="roomModal3" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Luxury Suite</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <img src="https://images.pexels.com/photos/1743373/pexels-photo-1743373.jpeg?auto=compress&cs=tinysrgb&w=800" class="img-fluid mb-3" alt="Luxury Suite">
+                    <h6>Suite Features:</h6>
+                    <ul>
+                        <li>60 sqm of ultimate luxury</li>
+                        <li>Separate bedroom with king-size bed</li>
+                        <li>Living room with sofa and dining area</li>
+                        <li>Panoramic city views</li>
+                        <li>Free high-speed WiFi</li>
+                        <li>Dual air conditioning zones</li>
+                        <li>65" Smart TV in living room, 40" TV in bedroom</li>
+                        <li>Executive work area</li>
+                        <li>Marble bathroom with jacuzzi and separate shower</li>
+                        <li>Premium minibar and Nespresso machine</li>
+                        <li>24/7 concierge service</li>
+                        <li>Complimentary breakfast and afternoon tea</li>
+                    </ul>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                    <button type="button" class="btn btn-navy" onclick="selectRoom('suite', 299)" data-bs-dismiss="modal">Book This Room</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Login Modal -->
+    <div class="modal fade" id="loginModal" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title">Login to Your Account</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="loginForm">
+                        <div class="mb-3">
+                            <label for="loginEmail" class="form-label">Email</label>
+                            <input type="email" class="form-control" id="loginEmail" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="loginPassword" class="form-label">Password</label>
+                            <input type="password" class="form-control" id="loginPassword" required>
+                        </div>
+                        <button type="submit" class="btn btn-navy w-100">Login</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-navy text-white py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h5 class="text-gold mb-3">LuxStay Hotel</h5>
+                    <p>Experience luxury hospitality redefined. Your comfort is our priority, and your satisfaction is our commitment.</p>
+                </div>
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h6 class="text-gold mb-3">Quick Links</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" class="text-white-50">Home</a></li>
+                        <li><a href="rooms.html" class="text-white-50">Rooms</a></li>
+                        <li><a href="contact.html" class="text-white-50">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h6 class="text-gold mb-3">Contact Info</h6>
+                    <p class="mb-2"><i class="bi bi-geo-alt me-2"></i>123 Luxury Avenue</p>
+                    <p class="mb-2"><i class="bi bi-telephone me-2"></i>+1 (555) 123-4567</p>
+                    <p class="mb-2"><i class="bi bi-envelope me-2"></i>info@luxstay.com</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button id="scrollTopBtn" class="scroll-top-btn">
+        <i class="bi bi-arrow-up"></i>
+    </button>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
